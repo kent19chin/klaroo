@@ -24,6 +24,7 @@ export const site = {
     email: "hello@klarooo.com",
     phoneLabel: "+1 519-781-2862",
     phoneHref: "tel:+15197812862",
+    whatsappHref: "https://wa.me/15197812862",
   },
 
   // Used by /terms and /privacy. Change here and both pages update.

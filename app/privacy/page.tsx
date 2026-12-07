@@ -427,8 +427,8 @@ const sections: LegalSection[] = [
     title: "Other websites",
     content: (
       <p>
-        Our website links to other sites and tools, such as our booking tool.
-        Their own privacy policies apply when you use them.
+        Our website links to other sites and tools, such as our booking tool
+        and WhatsApp. Their own privacy policies apply when you use them.
       </p>
     ),
   },

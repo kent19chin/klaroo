@@ -17,12 +17,10 @@ const initial: LeadState = { status: "idle" }
 /** Free check score sign-up, with booking links for people who'd rather talk. */
 export function FreeCheckForm({
   bookingHref,
-  phoneHref,
-  phoneLabel,
+  whatsappHref,
 }: {
   bookingHref: string
-  phoneHref: string
-  phoneLabel: string
+  whatsappHref: string
 }) {
   const [state, action, pending] = useActionState(submitLead, initial)
 
@@ -39,10 +37,12 @@ export function FreeCheckForm({
       </Link>{" "}
       or{" "}
       <Link
-        href={phoneHref}
+        href={whatsappHref}
+        target="_blank"
+        rel="noopener noreferrer"
         className="font-semibold text-ink underline underline-offset-4"
       >
-        call {phoneLabel}
+        message us on WhatsApp
       </Link>
       .
     </p>
