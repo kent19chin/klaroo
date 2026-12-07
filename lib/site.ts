@@ -20,13 +20,10 @@ export const site = {
   },
 
   contact: {
-    emailLabel: "Contact us",
-    email: "kent@klarooo.com",
-    phoneLabel: "[+60 XX-XXX XXXX]",
-    phoneHref: "tel:+60000000000", // TODO: real number
-    whatsappHref: "https://wa.me/60000000000", // TODO: real WhatsApp number
-    linkedinLabel: "[LinkedIn]",
-    linkedinHref: "#", // TODO: real LinkedIn URL
+    emailLabel: "hello@klarooo.com",
+    email: "hello@klarooo.com",
+    phoneLabel: "+1 519-781-2862",
+    phoneHref: "tel:+15197812862",
   },
 
   // Used by /terms and /privacy. Change here and both pages update.
@@ -124,12 +121,6 @@ export const navLinks = [
 
 /** Organization / ProfessionalService JSON-LD for every page. */
 export function organizationJsonLd() {
-  const sameAs =
-    site.contact.linkedinHref.startsWith("http") &&
-    !site.contact.linkedinHref.includes("wa.me/60000000000")
-      ? [site.contact.linkedinHref]
-      : undefined
-
   return {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
@@ -140,6 +131,7 @@ export function organizationJsonLd() {
     logo: `${site.url}/klarooo-logo.png`,
     image: `${site.url}/klarooo-logo.png`,
     email: site.contact.email,
+    telephone: site.contact.phoneLabel,
     areaServed: [
       {
         "@type": "Country",
@@ -172,10 +164,10 @@ export function organizationJsonLd() {
     contactPoint: {
       "@type": "ContactPoint",
       email: site.contact.email,
+      telephone: site.contact.phoneLabel,
       contactType: "sales",
       areaServed: site.location.countryCode,
       availableLanguage: ["English"],
     },
-    ...(sameAs ? { sameAs } : {}),
   }
 }

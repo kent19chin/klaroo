@@ -29,7 +29,6 @@ const columns = [
     links: [
       { label: site.contact.emailLabel, href: `mailto:${site.contact.email}` },
       { label: site.contact.phoneLabel, href: site.contact.phoneHref },
-      { label: site.contact.linkedinLabel, href: site.contact.linkedinHref },
     ],
   },
 ]
@@ -89,6 +88,9 @@ export function SiteFooter({
               </Link>
               <Link href={`mailto:${site.contact.email}`} className={linkClass}>
                 {site.contact.emailLabel}
+              </Link>
+              <Link href={site.contact.phoneHref} className={linkClass}>
+                {site.contact.phoneLabel}
               </Link>
             </nav>
           </div>
