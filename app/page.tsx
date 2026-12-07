@@ -541,8 +541,7 @@ export default function Home() {
           aside={
             <FreeCheckForm
               bookingHref={bookingHref}
-              phoneHref={site.contact.phoneHref}
-              phoneLabel={site.contact.phoneLabel}
+              whatsappHref={site.contact.whatsappHref}
             />
           }
         />
